@@ -77,6 +77,8 @@ Ball_X_Pos				=		$a
 Ball_X_Pos				=		$b
 Camera_X_Pos			=		$c
 Camera_Y_Pos			=		$d
+; Ball_X_Accel			=
+; Ball_Y_Accel			=
 
 ;=======================;
 ;       Constants       ;
