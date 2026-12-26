@@ -140,6 +140,10 @@ Main_Loop:
 .Get_Input    
 	callf Get_Input
     ld p3
-.Movement_Logic	
+.Movement_Logic ; Player Movement Logic
+	; Assign Ball's Vertical Momentum During Collision Check With Player.
+.Handle_Gravity ; Ball Movement Logic
+	ld Ball_Y_Accel
+.Handle_Speed_Cap
 .Draw_Graphics
 	P_Blit_Screen
