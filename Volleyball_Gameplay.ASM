@@ -78,7 +78,7 @@ Ball_X_Pos				=		$b
 Camera_X_Pos			=		$c
 Camera_Y_Pos			=		$d
 ; Ball_X_Accel			=
-; Ball_Y_Accel			=
+Ball_Y_Accel			=
 
 ;=======================;
 ;       Constants       ;
@@ -143,7 +143,8 @@ Main_Loop:
 .Movement_Logic ; Player Movement Logic
 	; Assign Ball's Vertical Momentum During Collision Check With Player.
 .Handle_Gravity ; Ball Movement Logic
-	ld Ball_Y_Accel
+	ld Bally_Y_Pos 
+	add Ball_Y_Accel
 .Handle_Speed_Cap
 .Draw_Graphics
 	P_Blit_Screen
